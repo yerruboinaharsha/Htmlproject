@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniStore - Testimonial & Subscribe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <style>
+
+    body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7;
+    color: white;
+}
+
+.header {
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    /* position: fixed; */
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.nav-menu a:hover,
+.nav-menu .active {
+    color: #007bff;
+}
+
+.nav-icons a:hover {
+    color: #007bff;
+}
+
+.hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 6rem 2rem;
+    background-color: #fff;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #444;
+    line-height: 1.2;
+}
+
+.cta-button {
+    background-color: #000;
+    color: #fff;
+    padding: 1rem 2.5rem;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-top: 1.5rem;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: right;
+}
+
+.hero-image img {
+    max-width: 80%;
+    height: auto;
+}
+
+.features-section {
+    padding: 80px 0;
+   
+}
+
+.features-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    gap: 20px;
+  
+}
+
+
+.feature-card{
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+   
+    padding: 10px;
+}    
+    
+
+
+
+.feature-icon {
+    font-size: 24px;
+    color:skyblue;
+    padding-top: 5px;
+}
+
+.feature-content h4 {
+    font-size: 16px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: skyblue;
+}
+
+.feature-content p {
+    font-size: 14px;
+    color: #777;
+}
+
+
+@media (max-width: 992px) {
+    .features-container {
+        gap: 20px;
+    }
+    .feature-card {
+        flex: 1 1 45%; 
+    }
+}
+
+@media (max-width: 576px) {
+    .features-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .feature-card {
+        width: 100%;
+        max-width: 400px; 
+    }
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+    padding: 2rem;
+}
+
+.products-section {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.products-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.products-header h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.go-to-shop {
+    text-decoration: none;
+    color: #666;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.product-grid {
+    display: flex;
+    justify-content: space-between;
+    
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background-color: #fff;
+    
+    text-align: center;    
+    flex-basis: calc(25%); 
+    position: relative;
+   
+}
+
+.product-image-container {
+    position: relative;
+    overflow: hidden;
+    padding: 2rem;
+}
+
+.product-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.product-card:hover .overlay {
+    opacity: 1;
+}
+
+.add-to-cart-btn {
+    background-color: #000;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.product-info {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product-name {
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.product-price {
+    font-size: 1.1rem;
+    color: skyblue;
+    font-weight: bold;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+    padding: 2rem;
+}
+
+.products-section {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.products-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.products-header h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.go-to-shop {
+    text-decoration: none;
+    color: #666;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.product-grid {
+    display: flex;
+    justify-content: space-between;
+   
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background-color: #fff;
+    
+    text-align: center;
+    flex-basis: calc(25% - 1.5rem); 
+    position: relative;
+}    
+   
+
+.product-image-container {
+    position: relative;
+    overflow: hidden;
+    padding: 2rem;
+}
+
+.product-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content:center;
+    align-items:end;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.product-card:hover .overlay {
+    opacity: 1;
+}
+
+.add-to-cart-btn {
+    background-color: #000;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.product-info {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product-name {
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.product-price {
+    font-size: 1.1rem;
+    color: skyblue;
+    font-weight:bolder;
+}
+
+
+.new-year-sale {
+    background-color: #f9f9f9;
+    padding: 80px 0;
+}
+
+.new-year-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.sale-content {
+    text-align: center;
+}
+
+.discount {
+    font-size: 24px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.sale-title {
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.shop-sale-btn {
+    background-color: #000;
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease;
+}
+
+.shop-sale-btn:hover {
+    background-color: #333;
+}
+
+.sale-image {
+    max-width: 50%;
+}
+
+.sale-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .sale-title {
+        font-size: 40px;
+    }
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+    padding: 2rem;
+}
+
+.latest-posts-section {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.posts-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.posts-header h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.read-blog {
+    text-decoration: none;
+    color: #666;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.post-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.post-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    text-align: center;
+    flex-basis: calc(33.33% - 1.5rem); 
+    position: relative;
+    overflow: hidden;
+}
+
+.post-image-container {
+    padding: 1.5rem;
+}
+
+.post-image {
+    max-width: 100%;
+    height: 600%;
+    display: block;
+}
+
+.post-info {
+    padding: 0.5rem 1rem 1.5rem;
+    text-align: left;
+}
+
+.post-date {
+    font-size: 0.8rem;
+    color: #888;
+    text-transform: uppercase;
+    margin: 0 0 0.5rem;
+}
+
+.post-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0;
+    line-height: 1.4;
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Testimonial Section */
+.testimonial-section {
+    text-align: center;
+    padding: 80px 0;
+    position: relative;
+}
+
+.testimonial-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.quote-icon {
+    font-size: 72px;
+    color: #f1f1f1;
+    margin-bottom: -30px;
+}
+
+.testimonial-content p {
+    font-size: 24px;
+    color: grey;
+    margin-bottom: 20px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.rating {
+    color: yellow;
+    margin-bottom: 10px;
+}
+
+.rating .far {
+    color: white;
+}
+
+.author {
+    font-size: 14px;
+    color: #777;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 40px;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.arrow:hover {
+    color: #888;
+}
+
+.left-arrow {
+    left: 20px;
+}
+
+.right-arrow {
+    right: 20px;
+}
+
+.subscribe-section {
+    background-color: #222;
+    color: #fff;
+    padding: 40px 0;
+}
+
+.subscribe-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.subscribe-text h2 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.subscribe-text p {
+    font-size: 14px;
+    color: #bbb;
+}
+
+.subscribe-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.subscribe-form input[type="email"] {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 5px;
+    width: 300px;
+    max-width: 100%;
+}
+
+.subscribe-form button {
+    padding: 12px 25px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.subscribe-form button:hover {
+    background-color: #0056b3;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    color: black;
+    background-color: #f9f9f9;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+
+.main-content {
+    padding: 60px 0;
+}
+
+.insta-shop-section {
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+.section-title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.product-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.product-item {
+    flex: 1 1 200px;
+    max-width: 220px;
+}
+
+.product-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+.footer {
+    background-color:white;
+    color: #bbb;
+    padding: 50px 0 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-column {
+    flex: 1 1 200px;
+    margin-bottom: 20px;
+}
+
+.footer-logo {
+    font-size: 24px;
+    font-weight: bold;
+    color:black;
+    margin-bottom: 15px;
+}
+
+.footer-column h4 {
+    font-size: 16px;
+    color:black;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.footer-column p,
+.footer-column a {
+    font-size: 14px;
+    color: #bbb;
+    text-decoration: none;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.social-icons {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    font-size: 18px;
+    color: grey;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #007bff;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid grey;
+    padding-top: 20px;
+    margin-top: 40px;
+}
+
+.footer-bottom p {
+    font-size: 12px;
+    color:grey;
+}
+
+.footer-bottom img {
+    height: 20px;
+    vertical-align: start;
+    margin-left: 10px;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: white;
+    color: #bbb;
+    padding: 50px;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    margin-top: 40px;
+}
+
+.footer-bottom-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px; 
+}
+
+.footer-bottom p {
+    font-size: 12px;
+    color: #999;
+    margin: 5px 0;
+}
+
+.footer-bottom a {
+    color: #999;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-bottom a:hover {
+    color: #fff;
+}
+
+.footer-bottom img {
+    height: 20px;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+
+.footer-bottom-left,
+.footer-bottom-center,
+.footer-bottom-right {
+    
+    flex: 1 1 250px; 
+}
+
+.footer-bottom-left p {
+    text-align: left;
+}
+
+.footer-bottom-center p {
+    text-align: center;
+}
+
+.footer-bottom-right p {
+    text-align: right;
+}
+
+@media (max-width: 768px) {
+    .footer-bottom-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-bottom-left p,
+    .footer-bottom-center p,
+    .footer-bottom-right p {
+        text-align: center;
+    }
+}
+
+  </style>
+
+  <header class="header">
+        <nav class="navbar">
+            <div class="logo">MiniStore.</div>
+            <ul class="nav-links">
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">SERVICES</a></li>
+                <li><a href="#">PRODUCTS</a></li>
+                <li><a href="#">WATCHES</a></li>
+                <li><a href="#">SALE</a></li>
+                <li><a href="#">BLOG</a></li>
+                <li><a href="#">PAGES</a></li>
+            </ul>
+        </nav>
+        
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>YOUR PRODUCTS<br>ARE GREAT.</h1>
+                <button class="cta-button">SHOP PRODUCT</button>
+            </div>
+            <div class="hero-image">
+                <img src="https://themewagon.github.io/MiniStore/images/banner-image.png" alt="Stylish Smartwatch">
+            </div>
+        </section>
+
+<section class="features-section">
+        <div class="container features-container">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-truck"></i>
+                </div>
+                <div class="feature-content">
+                    <h4>FREE DELIVERY</h4>
+                    <p>Consectetur adipi elit lorem ipsum dolor sit amet.</p>
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <div class="feature-content">
+                    <h4>QUALITY GUARANTEE</h4>
+                    <p>Dolor sit amet ipsum incons ectetur adipi elit.</p>
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-tags"></i>
+                </div>
+                <div class="feature-content">
+                    <h4>DAILY OFFERS</h4>
+                    <p>Amet consectetur adipi elit lorcme ipsum dolor sit.</p>
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="feature-content">
+                    <h4>100% SECURE PAYMENT</h4>
+                    <p>Rem Lopsum dolor sit amet, consectetur adipi elit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="products-section">
+    <div class="products-header">
+        <h2>MOBILE PRODUCTS</h2>
+        <a href="#" class="go-to-shop">GO TO SHOP</a>
+    </div>
+    <div class="product-grid">
+        <div class="product-card">
+            <div class="product-image-container">
+                <img src="https://themewagon.github.io/MiniStore/images/product-item2.jpg" alt="iPhone 11" class="product-image">
+                <div class="overlay">
+                    <button class="add-to-cart-btn">ADD TO CART 🛒</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <span class="product-name">IPHONE 11</span>
+                <span class="product-price">$1100</span>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image-container">
+                <img src="https://themewagon.github.io/MiniStore/images/product-item3.jpg" alt="iPhone 8" class="product-image">
+                <div class="overlay">
+                    <button class="add-to-cart-btn">ADD TO CART 🛒</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <span class="product-name">IPHONE 8</span>
+                <span class="product-price">$780</span>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image-container">
+                <img src="https://themewagon.github.io/MiniStore/images/product-item4.jpg" alt="iPhone 13" class="product-image">
+                <div class="overlay">
+                    <button class="add-to-cart-btn">ADD TO CART 🛒</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <span class="product-name">IPHONE 13</span>
+                <span class="product-price">$1500</span>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image-container">
+                <img src="https://themewagon.github.io/MiniStore/images/product-item5.jpg" alt="iPhone 12" class="product-image">
+                <div class="overlay">
+                    <button class="add-to-cart-btn">ADD TO CART 🛒</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <span class="product-name">IPHONE 12</span>
+                <span class="product-price">$1300</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="products-section">
+    <div class="products-header">
+        <h2>SMART WATCHES</h2>
+        <a href="#" class="go-to-shop">GO TO SHOP</a>
+    </div>
+    <div class="product-grid">
+        <div class="product-card">
+            <div class="product-image-container">
+                <img src="https://themewagon.github.io/MiniStore/images/product-item6.jpg" alt="Pink Watch" class="product-image">
+                <div class="overlay">
+                    <button class="add-to-cart-btn">ADD TO CART 🛒</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <span class="product-name">PINK WATCH</span>
+                <span class="product-price">$870</span>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image-container">
+                <img src="https://themewagon.github.io/MiniStore/images/product-item7.jpg" alt="Heavy Watch" class="product-image">
+                <div class="overlay">
+                    <button class="add-to-cart-btn">ADD TO CART 🛒</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <span class="product-name">HEAVY WATCH</span>
+                <span class="product-price">$680</span>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image-container">
+                <img src="https://themewagon.github.io/MiniStore/images/product-item8.jpg" alt="Spotted Watch" class="product-image">
+                <div class="overlay">
+                    <button class="add-to-cart-btn">ADD TO CART 🛒</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <span class="product-name">SPOTTED WATCH</span>
+                <span class="product-price">$750</span>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image-container">
+                <img src="https://themewagon.github.io/MiniStore/images/product-item9.jpg" alt="Black Watch" class="product-image">
+                <div class="overlay">
+                    <button class="add-to-cart-btn">ADD TO CART 🛒</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <span class="product-name">BLACK WATCH</span>
+                <span class="product-price">$650</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="new-year-sale">
+    <div class="container new-year-container">
+        <div class="sale-content">
+            <p class="discount">10% off</p>
+            <h1 class="sale-title">NEW YEAR SALE</h1>
+            <a href="#" class="shop-sale-btn">SHOP SALE</a>
+        </div>
+        <div class="sale-image">
+            <img src="https://themewagon.github.io/MiniStore/images/insta-item3.jpg" alt="iPhone 11 Pro">
+        </div>
+    </div>
+</section>
+
+<section class="latest-posts-section">
+    <div class="posts-header">
+        <h2>LATEST POSTS</h2>
+        <a href="#" class="read-blog">READ BLOG</a>
+    </div>
+    <div class="post-grid">
+        <div class="post-card">
+            <div class="post-image-container">
+                <img src="https://themewagon.github.io/MiniStore/images/post-item1.jpg" alt="Cool Gadgets" class="post-image">
+            </div>
+            <div class="post-info">
+                <p class="post-date">FEB 22, 2023 - GADGETS</p>
+                <h3 class="post-title">GET SOME COOL GADGETS IN 2023</h3>
+            </div>
+        </div>
+        <div class="post-card">
+            <div class="post-image-container">
+                <img src="https://themewagon.github.io/MiniStore/images/post-item2.jpg" alt="Technology Hack" class="post-image">
+            </div>
+            <div class="post-info">
+                <p class="post-date">FEB 25, 2023 - TECHNOLOGY</p>
+                <h3 class="post-title">TECHNOLOGY HACK YOU WON'T GET</h3>
+            </div>
+        </div>
+        <div class="post-card">
+            <div class="post-image-container">
+                <img src="https://themewagon.github.io/MiniStore/images/post-item3.jpg" alt="Small Camera" class="post-image">
+            </div>
+            <div class="post-info">
+                <p class="post-date">FEB 22, 2022 - CAMERA</p>
+                <h3 class="post-title">TOP 10 SMALL CAMERA IN THE WORLD</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="testimonial-section">
+        <div class="container testimonial-container">
+            <div class="quote-icon">
+                <i class="fas fa-quote-left"></i>
+            </div>
+            <div class="testimonial-content">
+                <p>"Tempus oncu enim pellen tesque este pretium in neque, elit morbi sagittis lorem habi mattis Pellen tesque pretium feugiat vel morbi suspen dise sagittis lorem habi tasse morbi."</p>
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <p class="author">- EMMA CHAMBERLIN</p>
+            </div>
+            <div class="arrow left-arrow">
+                <i class="fas fa-chevron-left"></i>
+            </div>
+            <div class="arrow right-arrow">
+                <i class="fas fa-chevron-right"></i>
+            </div>
+        </div>
+    </section>
+
+    <section class="subscribe-section">
+        <div class="container subscribe-container">
+            <div class="subscribe-text">
+                <h2>SUBSCRIBE US NOW</h2>
+                <p>Get lattest news, updates and deals directly mailed to your inbox.</p>
+            </div>
+            <div class="subscribe-form">
+                <input type="email" placeholder="Your email address here">
+                <button type="submit">SUBSCRIBE</button>
+            </div>
+        </div>
+    </section>
+    <main class="main-content">
+        <section class="insta-shop-section">
+            <h2 class="section-title">SHOP OUR INSTA</h2>
+            <div class="product-gallery">
+                <div class="product-item">
+                    <img src="https://themewagon.github.io/MiniStore/images/insta-item1.jpg" alt="Product Image 1">
+                </div>
+                <div class="product-item">
+                    <img src="https://themewagon.github.io/MiniStore/images/insta-item2.jpg" alt="Product Image 2">
+                </div>
+                <div class="product-item">
+                    <img src="https://themewagon.github.io/MiniStore/images/insta-item3.jpg" alt="Product Image 3">
+                </div>
+                <div class="product-item">
+                    <img src="https://themewagon.github.io/MiniStore/images/insta-item4.jpg" alt="Product Image 4">
+                </div>
+                <div class="product-item">
+                    <img src="https://themewagon.github.io/MiniStore/images/insta-item5.jpg" alt="Product Image 5">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-column about-us">
+                <h3 class="footer-logo">MiniStore.</h3>
+                <p>Nisi, purtas vitae, ultrices nunc. Sit ac sit suscipit hendreri it. Gravida massa volutpat aenean oel erui nullam fringilla.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column quick-links">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">ABOUT</a></li>
+                    <li><a href="#">SHOP</a></li>
+                    <li><a href="#">BLOGS</a></li>
+                    <li><a href="#">CONTACT</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column help">
+                <h4>HELP & INFO HELP</h4>
+                <ul>
+                    <li><a href="#">TRACK YOUR ORDER</a></li>
+                    <li><a href="#">RETURNS POLICIES</a></li>
+                    <li><a href="#">SHIPPING + DELIVERY</a></li>
+                    <li><a href="#">CONTACT US</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-us">
+                <h4>CONTACT US</h4>
+                <p>Do you have any queries or suggestions?</p>
+                <p><a href="mailto:yourinfo@gmail.com">yourinfo@gmail.com</a></p>
+                <p>If you need support? Just give us a call.</p>
+                <p>+55 111 222 333 44</p>
+            </div>
+        </div>
+       <div class="footer-bottom">
+        <div class="container footer-bottom-container">
+            <div class="footer-bottom-left">
+                
+                <p>We ship with: 
+                    <img src="https://themewagon.github.io/MiniStore/images/dhl.png" alt="Shipping partners" class="shipping-logos">
+                    <img src="https://themewagon.github.io/MiniStore/images/shippingcard.png" alt="shipping partners" class="shipping-logos">
+                </p>
+            </div>
+
+    <div class="footer-payment-options">
+    <p>Payment options: 
+    <img src="https://themewagon.github.io/MiniStore/images/visa.jpg" alt="Visa" class="payment-logo">
+    <img src="https://themewagon.github.io/MiniStore/images/mastercard.jpg" alt="Mastercard" class="payment-logo">
+    <img src="https://themewagon.github.io/MiniStore/images/paypal.jpg" alt="PayPal" class="payment-logo">
+  </p>
+</div>
+<div class="footer-bottom-right">
+    <p>&copy; Copyright 2023 MiniStore. Design by <a href="https://templatesjungle.com/">Templates Jungle</a></p>
+    <p>Distribution by <a href="#">ThemeWagon</a></p>
+</div>
+</footer>
+</body>
+</html>
